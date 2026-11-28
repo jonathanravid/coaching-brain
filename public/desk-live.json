@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-11-28",
   "asOf": "2026-11-28",
-  "ctl": 80,
-  "atl": 87.3,
-  "form": -7.4,
-  "restingHr": 71,
-  "restingDate": "2026-11-27",
+  "ctl": 79,
+  "atl": 83.3,
+  "form": -4.3,
+  "restingHr": 66,
+  "restingDate": "2026-11-28",
   "sessions": [
+    {
+      "date": "2026-11-28",
+      "name": "Montgomery County Running",
+      "type": "Run",
+      "mins": 46,
+      "km": 7.9,
+      "avgHr": 157,
+      "maxHr": 172,
+      "avgW": null,
+      "np": null,
+      "load": 40
+    },
     {
       "date": "2026-11-26",
       "name": "Block B — Sub-threshold 5x6 min at 4:15-4:30/km",
@@ -330,22 +342,22 @@
     },
     {
       "d": "2026-11-27",
-      "ctl": 79.4,
-      "atl": 84.6,
-      "form": -5.2
+      "ctl": 77.4,
+      "atl": 73.8,
+      "form": 3.6
     },
     {
       "d": "2026-11-28",
-      "ctl": 80,
-      "atl": 87.3,
-      "form": -7.4
+      "ctl": 79,
+      "atl": 83.3,
+      "form": -4.3
     },
     {
       "d": "2026-11-29",
-      "ctl": 78.9,
-      "atl": 80.5,
-      "form": -1.6
+      "ctl": 78,
+      "atl": 77,
+      "form": 1
     }
   ],
-  "refreshedAt": "2026-11-28T13:09:29.929Z"
+  "refreshedAt": "2026-11-28T20:59:41.267Z"
 }
