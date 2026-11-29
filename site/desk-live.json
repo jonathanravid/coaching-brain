@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "today": "2026-11-28",
-  "asOf": "2026-11-28",
-  "ctl": 79,
-  "atl": 83.3,
-  "form": -4.3,
+  "today": "2026-11-29",
+  "asOf": "2026-11-29",
+  "ctl": 78,
+  "atl": 77,
+  "form": 1,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
@@ -235,27 +235,9 @@
       "avgW": 167,
       "np": 201,
       "load": 111
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Block A — Sub-threshold 5x6 min at 4:15-4:30/km",
-      "type": "Run",
-      "mins": 55,
-      "km": 10.5,
-      "avgHr": 155,
-      "maxHr": 178,
-      "avgW": null,
-      "np": null,
-      "load": 57
     }
   ],
   "series": [
-    {
-      "d": "2026-11-12",
-      "ctl": 72.9,
-      "atl": 76,
-      "form": -3.1
-    },
     {
       "d": "2026-11-13",
       "ctl": 73.8,
@@ -357,7 +339,13 @@
       "ctl": 78,
       "atl": 77,
       "form": 1
+    },
+    {
+      "d": "2026-11-30",
+      "ctl": 76.8,
+      "atl": 70.5,
+      "form": 6.4
     }
   ],
-  "refreshedAt": "2026-11-29T02:12:04.913Z"
+  "refreshedAt": "2026-11-29T10:33:45.400Z"
 }
