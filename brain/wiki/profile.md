@@ -249,7 +249,7 @@ Before a week goes on the calendar, check these. Do not publish the week and fix
 - No swim on a long-bike weekday. Weekend is fine if there is time. The swim stays easy.
 - CSS only in a real pool at home, not a hotel.
 
-The midweek rides are the volume. Wednesday and Thursday are long and easy, 2:00–3:00, indoor 150–170 W, outdoor 125–140. A 60-minute spin on those days is how a week falls to 9 hours. The hard bike is Monday. The hard run is Tuesday. The long ride is Saturday. Hours climb 13, 14, 15 across the three weeks before the holiday, then the bike stops.
+The midweek ride is one long easy ride, not two medium ones. Wednesday is 2:30–3:00, easy. Thursday is short or off. Saturday is the long ride, 3:45–4:00, easy. Indoor 150–170 W. Outdoor 125–140. Two 2-hour rides are how the long-ride stimulus gets diluted. The hard bike is Monday. The hard run is Tuesday. Hours climb 13, 14, 15 across the three weeks before the holiday, then the bike stops.
 
 No swims in Block B. CSS never happened and stays open. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes.
 
