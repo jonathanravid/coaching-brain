@@ -155,7 +155,7 @@ Run miles are the hard day plus the long run. They stay under 20. Hours stay und
 | 3 | 9 Nov | R-subT, 5×6 min at 4:15–4:30 | 85 min | Thu night sweet spot 222–236 W. Fri 2×15 at 229–244 W (2) | Sat 4:30, 165–180 W indoor, legs decide. No bike Mon–Wed. | CSS Fri 13 Nov, home pool |
 | 4 | 16 Nov | R-Z4, 5×3 min at 4:00–4:06 | 75 min | Fri 2×20 at 239–252 W, start at 240 (1) | Sat 4:30 easy, 150–170 W indoor. Thu 3:00 easy. | CSS Mon 16 Nov. Aerobic Wed |
 | 5 | 23 Nov | R-subT, 5×6 at 4:15–4:30 | 80 min | B-SS 3×10 at 222–236, B-T 2×20 at 240 (2) | 3:00 easy, 150–170 W indoor | CSS Monday. Aerobic + 10×100 |
-| 6 | 30 Nov | R-subT | 85 min, ~10 mi | B-VO2 only (1) | 2:30 | S-aer + S-reps |
+| 6 | 30 Nov | R-subT, 5×6 at 4:15–4:30 | 85 min | B-VO2 only, 3×8 of 40/20 (1) | 3:00 easy, up from 2:30 to absorb the missed long ride | S-aer + S-reps |
 | 7 | 7 Dec | R-T | 80 min | B-SS, B-T (2) | 3:15 | S-aer + S-reps |
 | 8 | 14 Dec | R-T | 90 min, ~10 mi | B-SS, B-T (2) | 3:00 | S-aer + S-reps |
 | 9 | 21 Dec | R-subT, 4×6 | 60 min | One short easy ride before the 23rd. Then off the bike. | none after the 23rd | 1 × S-aer |
