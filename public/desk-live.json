@@ -5,8 +5,8 @@
   "ctl": 79,
   "atl": 83.3,
   "form": -4.3,
-  "restingHr": 66,
-  "restingDate": "2026-11-28",
+  "restingHr": 71,
+  "restingDate": "2026-11-27",
   "sessions": [
     {
       "date": "2026-11-28",
@@ -359,5 +359,5 @@
       "form": 1
     }
   ],
-  "refreshedAt": "2026-11-28T20:59:41.267Z"
+  "refreshedAt": "2026-11-29T02:12:04.913Z"
 }
