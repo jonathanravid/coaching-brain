@@ -249,7 +249,7 @@ Before a week goes on the calendar, check these. Do not publish the week and fix
 - No swim on a long-bike weekday. Weekend is fine if there is time. The swim stays easy.
 - CSS only in a real pool at home, not a hotel.
 
-No swims in Block B. CSS never happened and stays open. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes.
+The midweek rides are the volume. Wednesday and Thursday are long and easy, 2:00–3:00, indoor 150–170 W, outdoor 125–140. A 60-minute spin on those days is how a week falls to 9 hours. The hard bike is Monday. The hard run is Tuesday. The long ride is Saturday. Hours climb 13, 14, 15 across the three weeks before the holiday, then the bike stops.
 
 When a key session is scored, record the efficiency, not just the watts and the heart rate. Efficiency factor is normalized power divided by average heart rate. On a long ride, also record aerobic decoupling: first-half efficiency against second-half. Under 5% is coupled. Write both into that week's note and keep the indoor curve in this file, so a later session can be compared to this one. A 20-minute block, a 2×15, a 2×20, and a long ride are key sessions. A 40/20 is not. The heart rate on those is still climbing when the rep ends.
 
