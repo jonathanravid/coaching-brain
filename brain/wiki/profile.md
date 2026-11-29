@@ -249,7 +249,7 @@ Before a week goes on the calendar, check these. Do not publish the week and fix
 - No swim on a long-bike weekday. Weekend is fine if there is time. The swim stays easy.
 - CSS only in a real pool at home, not a hotel.
 
-The midweek ride is one long easy ride, not two medium ones. Wednesday is 2:30–3:00, easy. Thursday is short or off. Saturday is the long ride, 3:45–4:00, easy. Indoor 150–170 W. Outdoor 125–140. Two 2-hour rides are how the long-ride stimulus gets diluted. The hard bike is Monday. The hard run is Tuesday. Hours climb 13, 14, 15 across the three weeks before the holiday, then the bike stops.
+The bike workouts rotate. Repeating 3×10 and 2×20 every week is how the stimulus stalls. One week is VO2, the 40/20s. One week is sweet spot plus a 2×20. One week is over-unders plus a 2×20. The 2×20 is the FTP session. The other one changes. A retest belongs at the end of Block B, not in December. Wednesday is 2:30–3:00, easy. Thursday is short or off. Saturday is the long ride, 3:45–4:00, easy. Indoor 150–170 W. Outdoor 125–140. Two 2-hour rides are how the long-ride stimulus gets diluted. The hard bike is Monday. The hard run is Tuesday. Hours climb 13, 14, 15 across the three weeks before the holiday, then the bike stops.
 
 No swims in Block B. CSS never happened and stays open. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes.
 
