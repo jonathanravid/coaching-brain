@@ -155,8 +155,8 @@ Run miles are the hard day plus the long run. They stay under 20. Hours stay und
 | 3 | 9 Nov | R-subT, 5×6 min at 4:15–4:30 | 85 min | Thu night sweet spot 222–236 W. Fri 2×15 at 229–244 W (2) | Sat 4:30, 165–180 W indoor, legs decide. No bike Mon–Wed. | CSS Fri 13 Nov, home pool |
 | 4 | 16 Nov | R-Z4, 5×3 min at 4:00–4:06 | 75 min | Fri 2×20 at 239–252 W, start at 240 (1) | Sat 4:30 easy, 150–170 W indoor. Thu 3:00 easy. | CSS Mon 16 Nov. Aerobic Wed |
 | 5 | 23 Nov | R-subT, 5×6 at 4:15–4:30 | 80 min | B-SS 3×10 at 222–236, B-T 2×20 at 240 (2) | 3:00 easy, 150–170 W indoor | CSS Monday. Aerobic + 10×100 |
-| 6 | 30 Nov | Tue, 5×6 at 4:15–4:30 | 85 min | Mon, 40/20s only (1) | Wed 3:00, Sat 3:45. About 13.5h. | none |
-| 7 | 7 Dec | Tue, threshold 4×8 at 4:10–4:14 | 80 min | Mon sweet spot 3×10, Fri 2×20 (2) | Wed 3:30, Sat 4:00. About 14.5h. | none |
+| 6 | 30 Nov | Tue, 5×6 at 4:15–4:30 | 85 min | Mon, sweet spot 3×10 (1). 40/20s moved to 7 Dec. | Wed 3:00, Sat 3:45. About 13.5h. | none |
+| 7 | 7 Dec | Tue, threshold 4×8 at 4:10–4:14 | 80 min | Mon 40/20s, Fri 2×20 (2) | Wed 3:30, Sat 4:00. About 14.5h. | none |
 | 8 | 14 Dec | Tue, threshold 4×8 | 90 min | Mon over-unders 3×8, Fri 2×20 (2) | Wed 3:45, Sat 4:00. About 15.5h. | none |
 | 9 | 21 Dec | R-subT, 4×6 | 60 min | One short easy ride before the 23rd. Then off the bike. | none after the 23rd | 1 × S-aer |
 | 10 | 28 Dec | Easy run only, or off | 50 min easy, or off | Off the bike. Optional easy spin if a bike is there. No intervals. | none | 1 × S-aer if a pool is there |
