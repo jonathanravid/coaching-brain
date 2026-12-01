@@ -164,7 +164,7 @@
 - [[2026-10-19]] — Easy 3:30 Saturday. Sunday run 85 min at 156, a bit long. Extra easy 2h ride was not planned. Form −19.7 Monday.
 - [[2026-10-26]] — Week 1 done. Sunday was a travel day plus 96 min at Thunder Ridge, felt good. The 4:30 did not happen.
 - [[block-a-review]] — Block A absorbed. CSS still open. Indoor 240 W is 164, not 184.
-- [[2026-11-30]] — 30 Nov sweet spot: 228 W at 154, 158, 159. Matches 28 Oct. Not a step up.
+- [[2026-11-30]] — 1 Dec 5×6: all five in the band, finished 170–174. Under the cap. Better than 26 Nov.
 - [[2026-11-23]] — Blacksburg instead of the long ride. 1.5–2 hours tonight. Next week long ride is 3:00, not a makeup week.
 - [[2026-11-16]] — 22 Nov long run 5:19 at 151, max 161. First clean one. Easy pace stays.
 - [[2026-11-09]] — Weekly review 15 Nov. Body felt pretty good. Schedule worked even with travel. No issues. No zone changes. Making progress.
