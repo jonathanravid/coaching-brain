@@ -128,6 +128,7 @@ Indoor, trainer, MEASURED:
 - 243 W for 20 min on 24 Nov: average 159, max 166, efficiency 1.528 (MEASURED).
 - 251 W for 20 min on 24 Nov: average 163, max 167, efficiency 1.534 (MEASURED).
 - 229–235 W sweet spot on 28 Oct: average 156–159, max 163–167.
+- 228 W for 10 min on 30 Nov, three times: average 154, 158, 159, max 161–164. Efficiency 1.481, 1.443, 1.434 (MEASURED).
 - 246 W for 15 min on 30 Oct, twice: average 160 and 164, max 167 and 170.
 - 266 W for 20 min on the 21 Oct test, a Zwift race: average 187.
 
