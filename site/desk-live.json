@@ -1,13 +1,25 @@
 {
   "ok": true,
-  "today": "2026-12-03",
-  "asOf": "2026-12-03",
-  "ctl": 76.7,
-  "atl": 73.4,
-  "form": 3.4,
+  "today": "2026-12-04",
+  "asOf": "2026-12-04",
+  "ctl": 76,
+  "atl": 69.8,
+  "form": 6.3,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-03",
+      "name": "Block B — Easy spin 75 min",
+      "type": "VirtualRide",
+      "mins": 75,
+      "km": 36,
+      "avgHr": 133,
+      "maxHr": 146,
+      "avgW": 166,
+      "np": 170,
+      "load": 57
+    },
     {
       "date": "2026-12-02",
       "name": "Block B — Easy ride 3:00",
@@ -187,27 +199,9 @@
       "avgW": 147,
       "np": 147,
       "load": 28
-    },
-    {
-      "date": "2026-11-17",
-      "name": "Virginia Beach - 6x3'",
-      "type": "Run",
-      "mins": 56,
-      "km": 10.4,
-      "avgHr": 150,
-      "maxHr": 182,
-      "avgW": null,
-      "np": null,
-      "load": 54
     }
   ],
   "series": [
-    {
-      "d": "2026-11-17",
-      "ctl": 76.9,
-      "atl": 89.5,
-      "form": -12.7
-    },
     {
       "d": "2026-11-18",
       "ctl": 78.5,
@@ -300,16 +294,22 @@
     },
     {
       "d": "2026-12-03",
-      "ctl": 76.7,
-      "atl": 73.4,
-      "form": 3.4
+      "ctl": 77,
+      "atl": 75.1,
+      "form": 1.9
     },
     {
       "d": "2026-12-04",
-      "ctl": 75.7,
-      "atl": 68.3,
-      "form": 7.5
+      "ctl": 76,
+      "atl": 69.8,
+      "form": 6.3
+    },
+    {
+      "d": "2026-12-05",
+      "ctl": 77.4,
+      "atl": 78,
+      "form": -0.7
     }
   ],
-  "refreshedAt": "2026-12-03T19:35:24.870Z"
+  "refreshedAt": "2026-12-04T10:17:24.918Z"
 }
