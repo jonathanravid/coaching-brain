@@ -2,12 +2,48 @@
   "ok": true,
   "today": "2026-12-04",
   "asOf": "2026-12-04",
-  "ctl": 76,
-  "atl": 69.8,
-  "form": 6.3,
+  "ctl": 76.3,
+  "atl": 71.4,
+  "form": 5,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-04",
+      "name": "Zwift - Classique in London",
+      "type": "VirtualRide",
+      "mins": 11,
+      "km": 6,
+      "avgHr": 136,
+      "maxHr": 146,
+      "avgW": 168,
+      "np": 168,
+      "load": 8
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Zwift - Fine and Sandy in Makuri Islands",
+      "type": "VirtualRide",
+      "mins": 21,
+      "km": 10.8,
+      "avgHr": 138,
+      "maxHr": 146,
+      "avgW": 174,
+      "np": 174,
+      "load": 16
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Block B — Easy spin 60 min",
+      "type": "VirtualRide",
+      "mins": 35,
+      "km": 20,
+      "avgHr": 127,
+      "maxHr": 139,
+      "avgW": 159,
+      "np": 160,
+      "load": 23
+    },
     {
       "date": "2026-12-03",
       "name": "Block B — Easy spin 75 min",
@@ -300,16 +336,16 @@
     },
     {
       "d": "2026-12-04",
-      "ctl": 76,
-      "atl": 69.8,
-      "form": 6.3
+      "ctl": 76.3,
+      "atl": 71.4,
+      "form": 5
     },
     {
       "d": "2026-12-05",
-      "ctl": 77.4,
-      "atl": 78,
-      "form": -0.7
+      "ctl": 77.6,
+      "atl": 79.4,
+      "form": -1.8
     }
   ],
-  "refreshedAt": "2026-12-04T19:13:45.747Z"
+  "refreshedAt": "2026-12-05T01:53:04.327Z"
 }
