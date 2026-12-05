@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-05",
   "asOf": "2026-12-05",
-  "ctl": 77.6,
-  "atl": 79.4,
-  "form": -1.8,
+  "ctl": 78.5,
+  "atl": 84.1,
+  "form": -5.6,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-05",
+      "name": "Block B — Long ride 3:45, easy",
+      "type": "VirtualRide",
+      "mins": 225,
+      "km": 118.8,
+      "avgHr": 139,
+      "maxHr": 161,
+      "avgW": 163,
+      "np": 168,
+      "load": 167
+    },
     {
       "date": "2026-12-04",
       "name": "Zwift - Classique in London",
@@ -312,16 +324,16 @@
     },
     {
       "d": "2026-12-05",
-      "ctl": 77.6,
-      "atl": 79.4,
-      "form": -1.8
+      "ctl": 78.5,
+      "atl": 84.1,
+      "form": -5.6
     },
     {
       "d": "2026-12-06",
-      "ctl": 78.6,
-      "atl": 84.4,
-      "form": -5.9
+      "ctl": 79.4,
+      "atl": 88.5,
+      "form": -9.1
     }
   ],
-  "refreshedAt": "2026-12-05T10:51:04.686Z"
+  "refreshedAt": "2026-12-05T19:20:57.167Z"
 }
