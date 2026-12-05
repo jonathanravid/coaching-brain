@@ -258,6 +258,8 @@ The midweek ride is one long easy ride, not two medium ones. Wednesday is 2:30�
 
 Easy ride fueling is about 60 g of carbs in a bottle. Two bottles at 80–90 g on an easy ride upset the stomach on 5 Dec and forced a bathroom stop mid-block. More carbs only on a threshold session or harder.
 
+No swims in Block B. CSS never happened and stays open. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes.
+
 When a key session is scored, record the efficiency, not just the watts and the heart rate. Efficiency factor is normalized power divided by average heart rate. On a long ride, also record aerobic decoupling: first-half efficiency against second-half. Under 5% is coupled. Write both into that week's note and keep the indoor curve in this file, so a later session can be compared to this one. A 20-minute block, a 2×15, a 2×20, and a long ride are key sessions. A 40/20 is not. The heart rate on those is still climbing when the rep ends.
 
 When they correct a pace, a watt, a heart-rate zone, or a rule, update the file in that same turn, before the reply. Profile.md gets the standing rule. The current week note gets what changed and why. Index.md gets the one-line summary. Do not leave a correction only in the chat. That is how the 173 bpm target and the third run survived.
