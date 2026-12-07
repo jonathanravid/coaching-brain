@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-06",
   "asOf": "2026-12-06",
-  "ctl": 79.9,
-  "atl": 91.5,
-  "form": -11.6,
+  "ctl": 80.2,
+  "atl": 93.1,
+  "form": -12.9,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-06",
+      "name": "Block B — Easy spin 90 min",
+      "type": "Ride",
+      "mins": 91,
+      "km": 45.4,
+      "avgHr": 137,
+      "maxHr": 154,
+      "avgW": 168,
+      "np": 177,
+      "load": 65
+    },
     {
       "date": "2026-12-06",
       "name": "Block B — Long run 85 min Z2",
@@ -336,16 +348,16 @@
     },
     {
       "d": "2026-12-06",
-      "ctl": 79.9,
-      "atl": 91.5,
-      "form": -11.6
+      "ctl": 80.2,
+      "atl": 93.1,
+      "form": -12.9
     },
     {
       "d": "2026-12-07",
-      "ctl": 79.3,
-      "atl": 86.4,
-      "form": -7.1
+      "ctl": 79.5,
+      "atl": 87.8,
+      "form": -8.2
     }
   ],
-  "refreshedAt": "2026-12-06T19:21:05.324Z"
+  "refreshedAt": "2026-12-07T01:55:07.692Z"
 }
