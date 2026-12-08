@@ -2,12 +2,36 @@
   "ok": true,
   "today": "2026-12-07",
   "asOf": "2026-12-07",
-  "ctl": 79.5,
-  "atl": 87.8,
-  "form": -8.2,
+  "ctl": 79.8,
+  "atl": 89.1,
+  "form": -9.3,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-07",
+      "name": "Zwift - The Epiloch in Scotland",
+      "type": "VirtualRide",
+      "mins": 31,
+      "km": 16.3,
+      "avgHr": 128,
+      "maxHr": 139,
+      "avgW": 152,
+      "np": 160,
+      "load": 21
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Block B — Easy spin 90 min",
+      "type": "VirtualRide",
+      "mins": 60,
+      "km": 35.5,
+      "avgHr": 129,
+      "maxHr": 141,
+      "avgW": 161,
+      "np": 164,
+      "load": 42
+    },
     {
       "date": "2026-12-06",
       "name": "Block B — Easy spin 90 min",
@@ -336,16 +360,16 @@
     },
     {
       "d": "2026-12-07",
-      "ctl": 79.5,
-      "atl": 87.8,
-      "form": -8.2
+      "ctl": 79.8,
+      "atl": 89.1,
+      "form": -9.3
     },
     {
       "d": "2026-12-08",
-      "ctl": 79.5,
-      "atl": 86.4,
-      "form": -6.9
+      "ctl": 79.7,
+      "atl": 87.5,
+      "form": -7.8
     }
   ],
-  "refreshedAt": "2026-12-07T11:41:57.909Z"
+  "refreshedAt": "2026-12-08T02:12:23.815Z"
 }
