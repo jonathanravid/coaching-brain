@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-08",
   "asOf": "2026-12-08",
-  "ctl": 79.7,
-  "atl": 87.5,
-  "form": -7.8,
+  "ctl": 79.4,
+  "atl": 85.9,
+  "form": -6.5,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-08",
+      "name": "Block B — Threshold 4x8 min at 4:10-4:14/km",
+      "type": "Run",
+      "mins": 61,
+      "km": 11.8,
+      "avgHr": 154,
+      "maxHr": 180,
+      "avgW": null,
+      "np": null,
+      "load": 65
+    },
     {
       "date": "2026-12-07",
       "name": "Zwift - The Epiloch in Scotland",
@@ -348,16 +360,16 @@
     },
     {
       "d": "2026-12-08",
-      "ctl": 79.7,
-      "atl": 87.5,
-      "form": -7.8
+      "ctl": 79.4,
+      "atl": 85.9,
+      "form": -6.5
     },
     {
       "d": "2026-12-09",
-      "ctl": 78.5,
-      "atl": 79.6,
-      "form": -1.1
+      "ctl": 78.2,
+      "atl": 78.2,
+      "form": 0
     }
   ],
-  "refreshedAt": "2026-12-08T13:22:18.386Z"
+  "refreshedAt": "2026-12-09T00:48:48.319Z"
 }
