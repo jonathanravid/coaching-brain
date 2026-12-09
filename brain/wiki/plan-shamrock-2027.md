@@ -38,7 +38,7 @@ Absorbed means all of these, from the file, not from a feeling:
 - Easy runs stay at or under 161 bpm and at 5:15/km or slower. One "easy" day at 5:00/km fails the block.
 - The planned hard days were completed, not replaced by extra junk.
 - You did not report the tightness that shows up past the run cap.
-- Block A uses the 21 Oct trainer test. Indoor FTP is 252 W. Trainer reps at 239–252 W should sit at 184–189 bpm. If heart rate is already 194 at 245 W, the indoor number is too high and the reps get cut. On the road, heart rate is the target, not 252 W. Easy runs still have to stay at or under 161 bpm. CSS still happens in week 2.
+- Block A uses the 21 Oct trainer test. Indoor FTP is 252 W. The original check said those reps should sit at 184–189. That check is wrong. Measured heart rate at 240 W indoors is about 160. A rep that finishes near 160 at 239–252 W passed. A finish at 194 at 245 W would still mean the watts are too high. On the road, heart rate is the target, not 252 W. Easy runs still have to stay at or under 161 bpm. CSS was written for week 2 and did not happen.
 - Block B also needs threshold reps at 4:10–4:14/km with heart rate finishing 178–184, and indoor 2×20 at 239–252 W sitting around 160 bpm, not 184–189. Heart rate at 240 W indoors is about 160. If a 2×20 at 245 W finishes at 170, that is the session working. Cap is 183. A second 20-minute test belongs at the end of Block B, not in December. An outdoor test, when it happens, replaces the outdoor number. It does not replace 252 on the trainer.
 - Block C does not exist until the 10k time is written down. The pace in weeks 14–18 is that result, not 1:25.
 - Block E does not exist until Shamrock is raced. The April brick uses the legs you actually have in March.
@@ -83,7 +83,7 @@ Bike heart rate is wrong in the account and gets replaced. Old file: LTHR 186 an
 | Z5b | 190–196 |
 | Z5c | 197–201 |
 
-Indoor bike power is set from the 21 Oct trainer test. The test is the first 20 minutes of the Zwift race: 266 W at average heart rate 187 (MEASURED). Indoor FTP is 95% of that: 252 W (ESTIMATED). Intervals' eFTP on the race is 253 W. The crank file read 273 W for its best 20 minutes. Do not use it. Outdoor FTP is UNKNOWN. The athlete usually makes more power outside than on the trainer (athlete-reported). May 2026, outdoors, was 288 W for 27 minutes at the same heart rate. That is not this month's outdoor FTP. Do not program 290 W. Trainer sweet spot is 222–236 W. Trainer threshold reps are 239–252 W. Trainer VO2 reps are about 290 W and stay short. Outside, long rides stay on heart rate, 150–165 bpm. The 165–190 W band is the trainer endurance range only.
+Indoor bike power is set from the 21 Oct trainer test. The test is the first 20 minutes of the Zwift race: 266 W at average heart rate 187 (MEASURED). Indoor FTP is 95% of that: 252 W (ESTIMATED). Intervals' eFTP on the race is 253 W. The crank file read 273 W for its best 20 minutes. Do not use it. Outdoor FTP is UNKNOWN. The athlete usually makes more power outside than on the trainer (athlete-reported). May 2026, outdoors, was 288 W for 27 minutes at the same heart rate. That is not this month's outdoor FTP. Do not program 290 W. Trainer sweet spot is 222–236 W. Trainer threshold reps are 239–252 W. Trainer VO2 reps are about 290 W and stay short. A long ride is not 150–165 bpm and not 165–190 W. Indoor long rides are 150–170 W. Outdoor long rides are 125–140, cap 145.
 
 Swim zones: UNKNOWN. No CSS test in the file. Olympic swim pace is 1:25/100m (MEASURED, 1.56 km in 22:08). A 400/200 test in week 2 sets the zones.
 
@@ -91,7 +91,7 @@ Swim zones: UNKNOWN. No CSS test in the file. Olympic swim pace is 1:25/100m (ME
 
 1:25:00 is 4:02/km (MEASURED arithmetic). The fresh half is 1:29:18, which is 4:14/km (MEASURED). Riegel, exponent 1.06 (ESTIMATED model): a 1:25 half needs a 10k around 38:31. The best 10k in the file is 40:55, and it was the Olympic run, not a fresh 10k. The GPS 5k, 19:22 for 5.09 km, is 3:48/km. A certified 5k at that pace is about 19:00, and that still does not predict 1:25.
 
-Training pace through Gate 2 is 4:06–4:14/km. Not 4:02. The January 10k decides.
+The 4×8 is 4:10–4:14/km until two clean sessions. Then the next one starts at 4:10. 4:06/km is the measured 10k, not the repeating workout. Not 4:02. The January 10k decides the race pace. One session does not move a band. The rule is in [[profile]].
 
 Sub-2 at St. Anthony's is the closer goal. Swim is already ~22 minutes. The Pleasants bike was 56 minutes at 298 W. The Rumpass bike was 55 minutes at 245 W, and the run blew out to 44:00. Two minutes come from holding the Pleasants bike and not giving the run back. The April brick checks that. No fantasy split gets written into the watch before then.
 
@@ -146,7 +146,7 @@ Library, so the calendar entries are these structures:
 
 No swims in Block B. CSS never happened. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes. The swim rows below are the original plan. They are not on the calendar.
 
-Run miles are the hard day plus the long run. They stay under 20. Hours stay under 3 at 5:15/km and slower on the long run.
+Weeks 1–4 below are what was on the calendar then. Some of those watt and heart-rate lines were later corrected. Do not copy them onto a new week. The current prescription is the library above and the status line. Current targets live in [[profile]]. Score the workout against that file, then write the result in the week note.
 
 | Wk | Monday | Hard run | Long run | Hard bikes | Long ride | Swim |
 | --- | --- | --- | --- | --- | --- | --- |

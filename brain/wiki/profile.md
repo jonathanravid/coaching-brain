@@ -6,7 +6,7 @@ Name on the other training board: Jonathan Ravid (from that screen, 22 Oct 2026)
 
 Key weeks: [[2025-09-15]] · [[2025-09-22]] · [[2025-09-29]] · [[2026-01-05]] · [[2026-01-19]] · [[2026-03-16]] · [[2026-04-13]].
 
-Plan: [[plan-shamrock-2027]]. Race day: [[race-plan]]. Block A is on the intervals calendar, 26 Oct–22 Nov 2026. Later blocks are not.
+Plan: [[plan-shamrock-2027]]. Race day: [[race-plan]]. Block B is on the intervals calendar, 23 Nov 2026–10 Jan 2027. Blocks C through E are not.
 
 Source: 1,757 workouts from 22 Oct 2023 through 22 Oct 2026. Wellness (sleep, HRV, resting HR) was not used in the first pass. A later wellness pull found the gaps below. 917 of those rows are Strava activities the API will not expand. They were ignored on the first pass. The September 2025 calendar screenshot fills the ones that matter. Age was not used. No 220-minus-age formula.
 
@@ -144,7 +144,7 @@ Indoor prescription: sweet spot 222–236 W, 15-minute reps 229–244 W, 20-minu
 
 Outdoor prescription: heart rate only, and the length changes the zone. A quality rep, the outdoor version of the 2×15, is 155–165, cap 170. A long ride is not that. Holding 150–165 for 4 hours is one of the hardest sessions they can do (athlete-reported, 8 Nov). A 4-hour outdoor ride is 125–140, cap 145. The watts will land around 150–180. Do not push to 200 to force 150. Record the watts. Do not prescribe them. 180 and up is race power, about 266 W indoors, and it is not a workout target in either place.
 
-170 W is a Z1 heart rate indoors, not Z2. On a short indoor spin, a Z2 heart rate starts near 200 W and stops at 210 W or 165 bpm. On a long ride the legs are the limiter, not the heart (athlete-reported, 29 Oct: 167 W, heart rate 133, legs tired at the end). A long indoor ride holds 165–180 W. If the legs are heavy, it comes down. Heart rate in Z1 is the expected result, not a miss. An outdoor long ride uses 150–165 bpm and ignores the indoor watts.
+170 W is a Z1 heart rate indoors, not Z2. On a short indoor spin, a Z2 heart rate starts near 200 W and stops at 210 W or 165 bpm. On a long ride the legs are the limiter, not the heart (athlete-reported, 29 Oct: 167 W, heart rate 133, legs tired at the end). A long indoor ride holds 150–170 W. Heart rate in the 120s and 130s is the expected result, not a miss. If the legs are heavy, the watts come down. An outdoor long ride is 125–140, cap 145. The old outdoor 150–165 for four hours, and the old indoor 165–180 band, are deleted. Both were too hard.
 
 ## A races
 
@@ -276,16 +276,43 @@ A long bike and a swim do not share a weekday (athlete-reported, 28 Oct). That w
 
 Road running costs the legs more than trail at the same heart rate (athlete-reported, 31 Oct). A road long run gets no kilometer under 5:10. Trail is the better surface for the long run when it is available. The heart rate will not show this cost. The legs will.
 
-Every workout on the calendar has a pace or a power target as well as heart rate. Heart rate decides when the two disagree, except on a power session that is already inside its watt band. Do not add watts to force a heart-rate zone. That turns sweet spot into threshold. Outside, heart rate wins over the indoor watts. Swim pace is in the pool; the CSS reps stay unpaced. After a quality session, rewrite the next workout of that type from the last two or three of them. Do not use an age formula or a goal pace. Do not make the long run faster because a rep was fast. The easy ceiling stays 5:15/km and 161 bpm until an easy run is actually faster than that and the heart rate is still at or under 161.
+Every workout on the calendar has a pace or a power target as well as heart rate. Heart rate decides when the two disagree, except on a power session that is already inside its watt band. Do not add watts to force a heart-rate zone. That turns sweet spot into threshold. Outside, heart rate wins over the indoor watts. One session does not rewrite the next target. Two clean sessions of the same type do. The rule is below.
 
 Targets set 26 Oct 2026, from the files, not from the 1:25 goal:
 - 3-minute Z4 reps: 4:00–4:06/km. Updated from 27 Oct 2026. Six reps at 4:02–4:06/km, every one finished at 177–179, none over 179 (MEASURED). The 3:55 end is retired. The 17 Sep 3:59 rep is the older mark.
 - 6-minute sub-threshold: 4:15–4:30/km. The 10 Sep reps held 4:29–4:32/km for about 8 minutes at 164–168 (MEASURED).
-- Long run: 5:20–5:50/km, heart rate 153–161. The 25 Oct long run was 5:13/km at 156 and that was too quick (MEASURED). The 31 Oct long run is the baseline to beat: 5:18/km, average 152, max 160, nothing in Z3 (MEASURED). Do not adopt 5:18 yet. Change the easy pace only if a later long run is 5:15–5:20 and the heart rate is still at or under 161, with no kilometer under 5:00. One run does not move it. Two that match does.
+- Long run: 5:20–5:50/km, heart rate at or under 161. Do not go under 5:15. One run does not move it. Two long runs in 5:15–5:20 with heart rate still at or under 161, then the next one starts at 5:20. The 6 Dec run was 5:14 at max 164 in Virginia Beach heat. Not clean.
 - Indoor bike: sweet spot 222–236 W, 15-minute reps 229–244 W, 20-minute reps 239–252 W. Heart rate at 240 W is about 160. Do not program 173–183 on those reps. Cap is 183.
-- Outdoor bike: heart rate only, and length changes the zone. A quality rep is 155–165, cap 170. A long ride is 125–140, cap 145. Holding 150–165 for 4 hours is a race, not a long ride (athlete-reported, 8 Nov). Do not write indoor watts on an outdoor workout. Same watts run a lower heart rate outside (MEASURED: 241 W was 152–158 outside, 246 W was 160–164 inside).
-- Long indoor rides are 165–180 W. Legs are the limiter. Do not chase Z2 heart rate on them.
-- Aerobic swim: 1:40–1:55/100m until the 5 Nov CSS test.
+- Outdoor bike: heart rate only, and length changes the zone. A quality rep is 155–165, cap 170. A long ride is 125–140, cap 145. Do not write indoor watts on an outdoor workout.
+- Long indoor rides are 150–170 W. Legs are the limiter. Do not chase Z2 heart rate on them. The 165–180 band is deleted.
+- Aerobic swim: 1:40–1:55/100m. CSS never happened. No swims in Block B.
+
+## Do not drift
+
+The plan in [[plan-shamrock-2027]] is still the plan. Gates, blocks, the run cap, one hard run plus the long run, and two hard bikes or one. Learned numbers replace a sentence. They do not replace the plan.
+
+If two sentences in this file disagree, the later measured one wins, and the old sentence is deleted in that same turn. Do not leave both. That is how 165–180 W and outdoor 150–165 survived next to the correction.
+
+Where a fact lives:
+
+- This file: the standing number and the rule.
+- The plan: the week, the gate, and the library. Weeks 1–4 in the table are what was written then. Do not copy their watts forward.
+- The week note: what the workout did, scored against the standing number. Pace or watts, finish heart rate, and on a key session the efficiency.
+- The index: one line. Never replace the file.
+
+A session is clean only if every rep is in the band and the finish heart rate is in the band. One good rep does not count. The 8 Dec 4×8 is not clean. The first three were the 5×6.
+
+Two clean sessions of the same type, then the next one starts at the fast end of the current band. The band does not move on the second. It moves only after a third clean one that started at the fast end. One clean session changes nothing.
+
+Fast ends, until that third one:
+
+- 4×8: start at 4:10/km. Finish 178–184. Cap 184. Do not go to 4:06.
+- 5×6: start at 4:15/km. Finish 174–178. Cap 179.
+- Indoor 2×20: start at 252 W. Finish around 160–165. Cap 183.
+- Sweet spot: start at 236 W. Heart rate about 156–160. Cap 172.
+- Long run: start at 5:20/km. Heart rate at or under 161. Not under 5:15.
+
+FTP stays 252 W until the retest at the end of Block B. Race pace stays off 1:25 until the January 10k. Feeling good is not a reason to skip a step. Missing the band on the slow side is not a reason to stay there. The next one still starts inside the band.
 
 ## Interview
 

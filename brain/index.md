@@ -171,3 +171,4 @@
 - [[2026-11-09]] — Weekly review 15 Nov. Body felt pretty good. Schedule worked even with travel. No issues. No zone changes. Making progress.
 - [[2026-11-02]] — 8 Nov long run was 5:37 at 144, max 161. Slower than the 31 Oct baseline. Easy pace stays.
 - [[2026-12-07]] — 8 Dec 4×8: first three at 4:15–4:17, last one 4:08 at 180. Started too easy.
+- [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.
