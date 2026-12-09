@@ -2,11 +2,11 @@
 
 [[profile]] · [[race-plan]] · [index](../index.md)
 
-Status: BLOCK A REWRITTEN on 22 Oct 2026. 36 workouts, Monday 26 Oct through Sunday 22 Nov. Not a restore. Hours climb 13.5, 14.2, 15.0, 14.4 before the lift. Blocks B through E are not on the calendar.
+Status: Block B is on the calendar, 23 Nov through 10 Jan. Hard bike is Wednesday. Long ride is Thursday. No swims. Block A was absorbed. Blocks C through E are not on the calendar.
 
 Written with the block: indoor FTP 252 W from the 21 Oct trainer test. That is the intervals indoor FTP. The intervals outdoor field is the old stored 270 W, put back so the trainer test would not overwrite the road. 270 is not a current outdoor test. Outdoor FTP is UNKNOWN. Bike LTHR 185, bike max 201, bike heart-rate zones 149 / 165 / 172 / 183 / 189 / 196 / 201. Run LTHR 180, run max 198, run threshold pace 4:06/km. Swim threshold set to the measured race pace, 1:25/100m, until the 5 Nov CSS test replaces it. The CSS workout is all-out on purpose, so it has no pace target.
 
-Every bike step carries watts, and those watts are trainer watts from indoor FTP 252. Endurance on the trainer is 165–190 W. Sweet spot is 222–236 W. The Z4 bike reps are 229–244 W. Threshold is 239–252 W. Warmup and recovery are 110–145 W. Outside, do not hold those watts. Hold the heart rate. Outdoor power is usually higher (athlete-reported) and the current outdoor FTP is UNKNOWN.
+Every bike step carries watts, and those watts are trainer watts from indoor FTP 252. Long rides on the trainer are 150–170 W. Sweet spot is 222–236 W. The Z4 bike reps are 229–244 W. Threshold is 239–252 W. Warmup and recovery are 110–145 W. Outside, do not hold those watts. Hold the heart rate. Outdoor long rides are 125–140, cap 145. Outdoor FTP is UNKNOWN.
 
 Twelve hours is the week they can hold now, not a ceiling (athlete-reported, 22 Oct 2026). They have trained 15–16 hours before. The blocks build to that. The added hours are Z2 riding and swimming. Running stays at 3 hours or 20 miles. Hard bikes stay at 3 or fewer.
 
@@ -39,7 +39,7 @@ Absorbed means all of these, from the file, not from a feeling:
 - The planned hard days were completed, not replaced by extra junk.
 - You did not report the tightness that shows up past the run cap.
 - Block A uses the 21 Oct trainer test. Indoor FTP is 252 W. Trainer reps at 239–252 W should sit at 184–189 bpm. If heart rate is already 194 at 245 W, the indoor number is too high and the reps get cut. On the road, heart rate is the target, not 252 W. Easy runs still have to stay at or under 161 bpm. CSS still happens in week 2.
-- Block B also needs threshold reps at 4:06–4:14/km with heart rate in 178–184, and indoor bike reps at 239–252 W with heart rate in 184–189. Power up and heart rate up together means the indoor FTP was too high. Hold the next block. A second 20-minute test belongs at the end of Block B, not in November. An outdoor test, when it happens, replaces the outdoor number. It does not replace 252 on the trainer.
+- Block B also needs threshold reps at 4:10–4:14/km with heart rate finishing 178–184, and indoor 2×20 at 239–252 W sitting around 160 bpm, not 184–189. Heart rate at 240 W indoors is about 160. If a 2×20 at 245 W finishes at 170, that is the session working. Cap is 183. A second 20-minute test belongs at the end of Block B, not in December. An outdoor test, when it happens, replaces the outdoor number. It does not replace 252 on the trainer.
 - Block C does not exist until the 10k time is written down. The pace in weeks 14–18 is that result, not 1:25.
 - Block E does not exist until Shamrock is raced. The April brick uses the legs you actually have in March.
 
@@ -118,25 +118,25 @@ Sub-2 at St. Anthony's is the closer goal. Swim is already ~22 minutes. The Plea
 
 | Day | Session |
 | --- | --- |
-| Mon | Swim aerobic, drills. Optional light lift, not a leg burnout. |
+| Mon | Easy. Recovery from the weekend. |
 | Tue | The hard run, or the test. |
-| Wed | Bike 1, and the swim. A long bike day has no swim. |
-| Thu | The midweek long ride when the week has one. No swim that day. No run once the long run is 9 miles or more. |
-| Fri | Bike 2, unless the week is a one-hard-bike week. |
-| Sat | Long ride, Z2, 150–165 bpm. |
+| Wed | The hard bike. |
+| Thu | The midweek long ride. |
+| Fri | The second hard bike, on the weeks that have one. |
+| Sat | Long ride, easy. Indoor 150–170 W. Outdoor 125–140, cap 145. |
 | Sun | Long run, Z2. |
 
 Library, so the calendar entries are these structures:
 
 - R-Z4: 15 min at 5:20–5:40/km and Z2, then 3 min at 4:00–4:06/km and 171–179, 90 sec jog at 5:40–6:30/km, 10 min Z1. Pace from the 27 Oct reps. Heart rate decides.
 - R-subT: 15 min at 5:20–5:40/km and Z2, 6 min at 4:15–4:30/km and 171–179, 2 min jog, 10 min Z1. Pace from the 10 Sep 8-minute reps. Not the 3-minute pace.
-- R-T: 15 min Z2, 4×8 min at 4:02–4:14/km and 178–184, 2 min jog, 10 min Z1.
+- R-T: 15 min Z2, 4×8 min at 4:10–4:14/km and finish 178–184, 2 min jog, 10 min Z1. Do not go to 4:06. That is retired.
 - R-HMp: 15 min Z2, repeats at the Gate 2 pace, heart-rate cap 184, jog equal rest until the session says otherwise, 10 min Z1.
 - R-long: the minutes in the table, 5:20–5:50/km, heart rate 153–161. Walk at 162. Move this faster only when an easy long run is quicker than 5:20 and still at or under 161.
 - B-SS: 15 min at 110–145 W, 3×10 min at 222–236 W, 5 min at 110–145 W, 10 min at 110–145 W. Heart rate at these watts is about 156–160, from 28 Oct. Do not chase 166. Cap is 172.
 - B-Z4 indoor: 15 min at 110–145 W, 2×15 min at 229–244 W, 5 min at 110–145 W, 10 min cool-down. Heart rate at these watts is about 160. Cap is 183. Every step has watts.
 - B-Z4 outdoor: heart rate 155–165, cap 170. No watt target. Do not score the outdoor watts against 229–244.
-- B-T: 20 min at 110–145 W, 2×20 min at 239–252 W, heart-rate cap 189, recoveries at 110–145 W.
+- B-T: 20 min at 110–145 W, 2×20 min at 239–252 W, start at 240. Heart rate at 240 W is about 160. Cap is 183. Do not chase 184–189.
 - B-VO2: 15 min at 110–145 W, 6×3 min at 290–305 W, heart-rate cap 196, 3 min at 110–145 W. No other hard bike that week.
 - B-20TT: cancelled. The 21 Oct test stands.
 - B-long: the goal is time. Indoor 150–170 W, heart rate in the 120s and 130s is correct. Outdoor 125–140, cap 145. A 4-hour ride at 150–165 is a race, not a long ride. Eat. No sprints. If the legs are heavy, the watts come down.
@@ -144,7 +144,7 @@ Library, so the calendar entries are these structures:
 - S-css: warmup 400 m easy, then the main set: 400 all-out, 60 sec rest, 200 all-out. CSS = (400 time − 200 time) / 2. No pace target on the test.
 - S-reps: warmup 400 m easy, main set 10×100 with 20 sec rest, cooldown 200 m easy. Start at 1:35/100m and move toward 1:25 only after CSS exists.
 
-## Weeks
+No swims in Block B. CSS never happened. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes. The swim rows below are the original plan. They are not on the calendar.
 
 Run miles are the hard day plus the long run. They stay under 20. Hours stay under 3 at 5:15/km and slower on the long run.
 
