@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "today": "2026-12-08",
-  "asOf": "2026-12-08",
-  "ctl": 79.4,
-  "atl": 85.9,
-  "form": -6.5,
+  "today": "2026-12-09",
+  "asOf": "2026-12-09",
+  "ctl": 78.2,
+  "atl": 78.2,
+  "form": 0,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
@@ -235,39 +235,9 @@
       "avgW": null,
       "np": null,
       "load": null
-    },
-    {
-      "date": "2026-11-22",
-      "name": "Zwift - Jon Ravid's Meetup on Tempus Fugit in Watopia",
-      "type": "VirtualRide",
-      "mins": 60,
-      "km": 33.6,
-      "avgHr": 135,
-      "maxHr": 145,
-      "avgW": 175,
-      "np": 177,
-      "load": 50
-    },
-    {
-      "date": "2026-11-22",
-      "name": "Virginia Beach Running",
-      "type": "Run",
-      "mins": 81,
-      "km": 15.1,
-      "avgHr": 151,
-      "maxHr": 161,
-      "avgW": null,
-      "np": null,
-      "load": 80
     }
   ],
   "series": [
-    {
-      "d": "2026-11-22",
-      "ctl": 81.6,
-      "atl": 106.4,
-      "form": -24.9
-    },
     {
       "d": "2026-11-23",
       "ctl": 79.7,
@@ -369,7 +339,13 @@
       "ctl": 78.2,
       "atl": 78.2,
       "form": 0
+    },
+    {
+      "d": "2026-12-10",
+      "ctl": 79.3,
+      "atl": 84.2,
+      "form": -4.9
     }
   ],
-  "refreshedAt": "2026-12-09T00:48:48.319Z"
+  "refreshedAt": "2026-12-09T12:53:00.563Z"
 }
