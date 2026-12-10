@@ -171,5 +171,6 @@
 - [[2026-11-09]] — Weekly review 15 Nov. Body felt pretty good. Schedule worked even with travel. No issues. No zone changes. Making progress.
 - [[2026-11-02]] — 8 Nov long run was 5:37 at 144, max 161. Slower than the 31 Oct baseline. Easy pace stays.
 - [[2026-12-07]] — 8 Dec 4×8: first three at 4:15–4:17, last one 4:08 at 180. Started too easy.
-- [[2026-12-07]] — 9 Dec 40/20s: 324–337 W, finished 173, 177, 179. About 5 W up on 20 Nov, same heart rate. Cap 183.
+- [[2026-12-07]] — 9 Dec 40/20s: 324–337 W, finished 173, 177, 179. About 5 W up on 20 Nov, same heart rate.
+- [[2026-12-07]] — 10 Dec easy ride: 3:00 at 167 W, HR 135, decoupling 0.5%. Middle sat at 175. No blocks.
 - [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.
