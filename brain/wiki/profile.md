@@ -119,6 +119,7 @@ Indoor, trainer, MEASURED:
 
 - 167 W steady for 2:30 on 29 Oct: average 133, max 145, all Z1.
 - 185 W for 30 min on 21 Nov: average 141 (MEASURED).
+- 185 W for 20 min, six times, on 12 Dec: heart rate 137–142, max 146. Inside each rep the decoupling was −1.4% to +1.6% (MEASURED).
 - 190 W for 25 min on 21 Nov: average 145 (MEASURED).
 - 193 W for 20 min on 21 Nov: average 150 (MEASURED).
 - 195–196 W for 20 min on 14 Nov, hour 3–4 of a 4-hour ride: average 148 and 150 (MEASURED).
@@ -262,7 +263,7 @@ Easy ride fueling is about 60 g of carbs in a bottle. Two bottles at 80–90 g o
 
 No swims in Block B. CSS never happened and stays open. Ask whether to add swimming when Block B is reviewed, before Block C is planned. Do not put a swim on the calendar until they say yes.
 
-When a key session is scored, record the efficiency, not just the watts and the heart rate. Efficiency factor is normalized power divided by average heart rate. On a long ride, also record aerobic decoupling: first-half efficiency against second-half. Under 5% is coupled. Write both into that week's note and keep the indoor curve in this file, so a later session can be compared to this one. A 20-minute block, a 2×15, a 2×20, and a long ride are key sessions. A 40/20 is not. The heart rate on those is still climbing when the rep ends.
+When a key session is scored, record the efficiency, not just the watts and the heart rate. Efficiency factor is normalized power divided by average heart rate. Decoupling is scored on the work itself, not the whole file. Split the interval in half: a 20-minute rep is two 10s, a 10-minute rep is two 5s. Decoupling is (first half − second half) / first half. Under 5% is coupled. A whole-ride split mixes the warmup and the cooldown and is not the number. If the power changed between the two halves, say so. That is not drift. Write it into that week's note and keep the indoor curve in this file. A 20-minute block, a 2×15, a 2×20, and a long ride are key sessions. A 40/20 is not. The heart rate on those is still climbing when the rep ends.
 
 When they correct a pace, a watt, a heart-rate zone, or a rule, update the file in that same turn, before the reply. Profile.md gets the standing rule. The current week note gets what changed and why. Index.md gets the one-line summary. Do not leave a correction only in the chat. That is how the 173 bpm target and the third run survived.
 
