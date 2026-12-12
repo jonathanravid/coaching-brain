@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-11",
   "asOf": "2026-12-11",
-  "ctl": 81.3,
-  "atl": 92.6,
-  "form": -11.4,
+  "ctl": 81.9,
+  "atl": 96.2,
+  "form": -14.3,
   "restingHr": 71,
   "restingDate": "2026-11-27",
   "sessions": [
+    {
+      "date": "2026-12-11",
+      "name": "Zwift",
+      "type": "VirtualRide",
+      "mins": 100,
+      "km": 52.6,
+      "avgHr": 142,
+      "maxHr": 168,
+      "avgW": 179,
+      "np": 203,
+      "load": 108
+    },
     {
       "date": "2026-12-10",
       "name": "Block B — Easy ride 3:30",
@@ -336,16 +348,16 @@
     },
     {
       "d": "2026-12-11",
-      "ctl": 81.3,
-      "atl": 92.6,
-      "form": -11.4
+      "ctl": 81.9,
+      "atl": 96.2,
+      "form": -14.3
     },
     {
       "d": "2026-12-12",
-      "ctl": 82.7,
-      "atl": 98.9,
-      "form": -16.3
+      "ctl": 83.3,
+      "atl": 102.1,
+      "form": -18.8
     }
   ],
-  "refreshedAt": "2026-12-11T10:21:03.315Z"
+  "refreshedAt": "2026-12-12T04:17:43.015Z"
 }
