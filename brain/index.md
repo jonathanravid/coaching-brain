@@ -174,4 +174,5 @@
 - [[2026-12-07]] — 9 Dec 40/20s: 324–337 W, finished 173, 177, 179. About 5 W up on 20 Nov, same heart rate.
 - [[2026-12-07]] — 10 Dec easy ride: 3:00 at 167 W, HR 135, decoupling 0.5%. Middle sat at 175. No blocks.
 - [[2026-12-07]] — 11 Dec 2×20: 245 W at 161, 246 W at 164. Second clean one. Next starts at 252.
+- [[2026-12-07]] — 12 Dec long ride is a Strava shell. No watts or heart rate. Form −22.9.
 - [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.
