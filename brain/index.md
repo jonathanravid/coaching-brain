@@ -176,4 +176,5 @@
 - [[2026-12-07]] — 11 Dec 2×20: 245 W at 161, 246 W at 164. Second clean one. Next starts at 252.
 - [[2026-12-07]] — 12 Dec was 6×20 at 185 W. Inside each rep, decoupling −1.4% to +1.6%. Not the flat ride.
 - [[2026-12-07]] — 13 Dec long run 5:02 at 156, max 167. Felt controlled. Too fast. Easy pace stays. Form −33.3.
+- [[2026-12-14]] — Friday off, Saturday is 2×20 at 252 W inside about 2:00. Thursday stays the easy 3:45. About 11h.
 - [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.

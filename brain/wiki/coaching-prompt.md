@@ -92,7 +92,7 @@ An easier week is not on the calendar until the 10k week of 11 Jan. Form around 
 
 Pull the activity. Score the reps, not the average of the whole file. For a run, join the pieces if the watch split them at the kilometer. Report pace and the heart rate at the end of the rep. For a bike, report watts, average heart rate, max, and efficiency on a key session.
 
-Efficiency is normalized power divided by average heart rate. Record it on a 2×20, a 2×15, a 20-minute block, and a long ride. On a long ride, also record aerobic decoupling: first-half efficiency against second-half. Under 5% is coupled. A 40/20 is not a key session for efficiency. The heart rate is still climbing when the rep ends.
+Efficiency is normalized power divided by average heart rate. Record it on a 2×20, a 2×15, a 20-minute block, and a long ride. Decoupling is the two halves of the interval, not the whole file. A 20-minute rep is two 10s. Under 5% is coupled. A 40/20 is not a key session for efficiency. The heart rate is still climbing when the rep ends.
 
 Compare to the last two or three of that type, from the profile and the week notes. One session does not move a zone. Two that match does.
 

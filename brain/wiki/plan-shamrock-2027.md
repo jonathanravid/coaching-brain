@@ -157,7 +157,7 @@ Weeks 1–4 below are what was on the calendar then. Some of those watt and hear
 | 5 | 23 Nov | R-subT, 5×6 at 4:15–4:30 | 80 min | B-SS 3×10 at 222–236, B-T 2×20 at 240 (2) | 3:00 easy, 150–170 W indoor | CSS Monday. Aerobic + 10×100 |
 | 6 | 30 Nov | Tue, 5×6 at 4:15–4:30 | 85 min | Mon, sweet spot 3×10 (1). 40/20s moved to 7 Dec. | Wed 3:00, Sat 3:45. About 13.5h. | none |
 | 7 | 7 Dec | Tue, threshold 4×8 at 4:10–4:14 | 80 min | Wed 40/20s, Fri 2×20 (2) | Thu 3:30, Sat 4:00. About 14.5h. | none |
-| 8 | 14 Dec | Tue, threshold 4×8 | 90 min | Wed over-unders 3×8, Fri 2×20 (2) | Thu 3:45, Sat 4:00. About 15.5h. | none |
+| 8 | 14 Dec | Tue, 4×8, start at 4:10 | 90 min | Wed over-unders 3×8. Sat 2×20 at 252 W inside about 2:00. Friday off. | Thu 3:45 easy. About 11h. | none |
 | 9 | 21 Dec | R-subT, 4×6 | 60 min | One short easy ride before the 23rd. Then off the bike. | none after the 23rd | 1 × S-aer |
 | 10 | 28 Dec | Easy run only, or off | 50 min easy, or off | Off the bike. Optional easy spin if a bike is there. No intervals. | none | 1 × S-aer if a pool is there |
 | 11 | 4 Jan | R-subT, 4×6, not threshold | 60 min | One easy ride, then one short sweet spot (1) | 2:00 easy | 1 × S-aer |
