@@ -178,4 +178,5 @@
 - [[2026-12-07]] — 13 Dec long run 5:02 at 156, max 167. Felt controlled. Too fast. Easy pace stays. Form −33.3.
 - [[2026-12-14]] — Friday off, Saturday is 2×20 at 252 W. Thursday stays the easy 3:45.
 - [[2026-12-14]] — Tuesday is the over-unders. Wednesday is the 4×8. Switched for the rain and humidity.
+- [[2026-12-14]] — 15 Dec over-unders: 259–265 W, max 167. Unders held the heart rate. Cap 183. One under missing per set.
 - [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.
