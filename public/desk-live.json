@@ -1,13 +1,25 @@
 {
   "ok": true,
-  "today": "2026-12-14",
-  "asOf": "2026-12-14",
-  "ctl": 85.1,
-  "atl": 105.5,
-  "form": -20.5,
+  "today": "2026-12-15",
+  "asOf": "2026-12-15",
+  "ctl": 84.9,
+  "atl": 101.5,
+  "form": -16.6,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-14",
+      "name": "Block B — Easy spin 90 min",
+      "type": "VirtualRide",
+      "mins": 92,
+      "km": 47.8,
+      "avgHr": 124,
+      "maxHr": 136,
+      "avgW": 155,
+      "np": 160,
+      "load": 62
+    },
     {
       "date": "2026-12-13",
       "name": "Block B — Easy spin 90 min",
@@ -247,27 +259,9 @@
       "avgW": 162,
       "np": 163,
       "load": 84
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Montgomery County Running",
-      "type": "Run",
-      "mins": 46,
-      "km": 7.9,
-      "avgHr": 157,
-      "maxHr": 172,
-      "avgW": null,
-      "np": null,
-      "load": 40
     }
   ],
   "series": [
-    {
-      "d": "2026-11-28",
-      "ctl": 76.6,
-      "atl": 69.3,
-      "form": 7.3
-    },
     {
       "d": "2026-11-29",
       "ctl": 76.7,
@@ -360,16 +354,22 @@
     },
     {
       "d": "2026-12-14",
-      "ctl": 85.1,
-      "atl": 105.5,
-      "form": -20.5
+      "ctl": 85.3,
+      "atl": 106.7,
+      "form": -21.4
     },
     {
       "d": "2026-12-15",
-      "ctl": 84.7,
-      "atl": 100.7,
-      "form": -16
+      "ctl": 84.9,
+      "atl": 101.5,
+      "form": -16.6
+    },
+    {
+      "d": "2026-12-16",
+      "ctl": 84.5,
+      "atl": 97.1,
+      "form": -12.6
     }
   ],
-  "refreshedAt": "2026-12-14T15:46:43.029Z"
+  "refreshedAt": "2026-12-15T12:46:14.930Z"
 }
