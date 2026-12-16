@@ -179,5 +179,5 @@
 - [[2026-12-14]] — Friday off, Saturday is 2×20 at 252 W. Thursday stays the easy 3:45.
 - [[2026-12-14]] — Tuesday is the over-unders. Wednesday is the 4×8. Switched for the rain and humidity.
 - [[2026-12-14]] — 15 Dec over-unders: both 220s were there. Heart rate fell 8–11 bpm. Ended 161–167. Watts stay 260/220.
-- [[2026-12-14]] — 16 Dec 4×8: 4:11, 4:08, 4:12, 4:12. Second rep opened at 4:05. Not clean. Next still starts at 4:10.
+- [[2026-12-14]] — 16 Dec 4×8: 4:11, 4:08, 4:12, 4:12. Heart rate ended 177–180. The session counts. Next still starts at 4:10.
 - [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.
