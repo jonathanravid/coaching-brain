@@ -1,13 +1,25 @@
 {
   "ok": true,
-  "today": "2026-12-15",
-  "asOf": "2026-12-15",
+  "today": "2026-12-16",
+  "asOf": "2026-12-16",
   "ctl": 84.9,
-  "atl": 101.5,
-  "form": -16.6,
+  "atl": 99.3,
+  "form": -14.4,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-15",
+      "name": "Block B — Over-unders 3x8 min",
+      "type": "VirtualRide",
+      "mins": 89,
+      "km": 39,
+      "avgHr": 136,
+      "maxHr": 167,
+      "avgW": 176,
+      "np": 191,
+      "load": 86
+    },
     {
       "date": "2026-12-14",
       "name": "Block B — Easy spin 90 min",
@@ -247,27 +259,9 @@
       "avgW": 183,
       "np": 195,
       "load": 70
-    },
-    {
-      "date": "2026-11-29",
-      "name": "Zwift - Mountain Route in Watopia",
-      "type": "VirtualRide",
-      "mins": 121,
-      "km": 57.6,
-      "avgHr": 131,
-      "maxHr": 145,
-      "avgW": 162,
-      "np": 163,
-      "load": 84
     }
   ],
   "series": [
-    {
-      "d": "2026-11-29",
-      "ctl": 76.7,
-      "atl": 71.3,
-      "form": 5.5
-    },
     {
       "d": "2026-11-30",
       "ctl": 76.6,
@@ -360,16 +354,22 @@
     },
     {
       "d": "2026-12-15",
-      "ctl": 84.9,
-      "atl": 101.5,
-      "form": -16.6
+      "ctl": 85.3,
+      "atl": 104,
+      "form": -18.7
     },
     {
       "d": "2026-12-16",
-      "ctl": 84.5,
-      "atl": 97.1,
-      "form": -12.6
+      "ctl": 84.9,
+      "atl": 99.3,
+      "form": -14.4
+    },
+    {
+      "d": "2026-12-17",
+      "ctl": 86,
+      "atl": 103.7,
+      "form": -17.6
     }
   ],
-  "refreshedAt": "2026-12-15T12:46:14.930Z"
+  "refreshedAt": "2026-12-16T06:37:33.185Z"
 }
