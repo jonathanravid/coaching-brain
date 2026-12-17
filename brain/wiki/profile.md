@@ -120,6 +120,7 @@ Indoor, trainer, MEASURED:
 - 167 W steady for 2:30 on 29 Oct: average 133, max 145, all Z1.
 - 185 W for 30 min on 21 Nov: average 141 (MEASURED).
 - 185 W for 20 min, six times, on 12 Dec: heart rate 137–142, max 146. Inside each rep the decoupling was −1.4% to +1.6% (MEASURED).
+- 190–200 W for 20 min, four times, on 17 Dec: heart rate 139–143, max 147. Decoupling inside each rep was about zero (MEASURED). Same heart rate as the 185s, at more watts. 200 W is not the long-ride pace.
 - 190 W for 25 min on 21 Nov: average 145 (MEASURED).
 - 193 W for 20 min on 21 Nov: average 150 (MEASURED).
 - 195–196 W for 20 min on 14 Nov, hour 3–4 of a 4-hour ride: average 148 and 150 (MEASURED).
