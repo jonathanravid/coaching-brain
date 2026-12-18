@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-17",
   "asOf": "2026-12-17",
-  "ctl": 86.2,
-  "atl": 104.6,
-  "form": -18.4,
+  "ctl": 86.5,
+  "atl": 106.1,
+  "form": -19.6,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-17",
+      "name": "Block B — Easy ride 3:45",
+      "type": "VirtualRide",
+      "mins": 180,
+      "km": 78.2,
+      "avgHr": 133,
+      "maxHr": 147,
+      "avgW": 169,
+      "np": 174,
+      "load": 143
+    },
     {
       "date": "2026-12-16",
       "name": "Block B — Threshold 4x8 min at 4:10-4:14/km",
@@ -360,16 +372,16 @@
     },
     {
       "d": "2026-12-17",
-      "ctl": 86.2,
-      "atl": 104.6,
-      "form": -18.4
+      "ctl": 86.5,
+      "atl": 106.1,
+      "form": -19.6
     },
     {
       "d": "2026-12-18",
-      "ctl": 84.2,
-      "atl": 90.7,
-      "form": -6.5
+      "ctl": 84.4,
+      "atl": 91.9,
+      "form": -7.5
     }
   ],
-  "refreshedAt": "2026-12-17T22:51:25.556Z"
+  "refreshedAt": "2026-12-18T02:26:39.138Z"
 }
