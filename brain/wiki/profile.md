@@ -150,6 +150,22 @@ Outdoor prescription: heart rate only, and the length changes the zone. A qualit
 
 170 W is a Z1 heart rate indoors, not Z2. On a short indoor spin, a Z2 heart rate starts near 200 W and stops at 210 W or 165 bpm. On a long ride the legs are the limiter, not the heart (athlete-reported, 29 Oct: 167 W, heart rate 133, legs tired at the end). A long indoor ride holds 150–170 W. Heart rate in the 120s and 130s is the expected result, not a miss. If the legs are heavy, the watts come down. An outdoor long ride is 125–140, cap 145. The old outdoor 150–165 for four hours, and the old indoor 165–180 band, are deleted. Both were too hard.
 
+## Indoor LT1
+
+ESTIMATED. Not a lactate test. Indoor only.
+
+LT1 is the first rise in blood lactate above rest, about baseline plus 0.5 mmol/L or near 2 mmol/L depending on the lab method. Those methods do not agree. It is the line between the moderate and heavy domains. Below it, oxygen uptake settles quickly and lactate stays near rest. Above it, lactate is higher but can still level off until the second threshold. Their indoor FTP of 252 W is a field stand-in for that second line, not this one. A fixed percent of FTP is a poor way to find it. Heart rate does not break at LT1. A flat heart rate across 15 W is inside the noise of a 20-minute average, and stroke volume can absorb a small step. The old idea that heart rate flattens at the aerobic threshold does not hold.
+
+What the rides show:
+
+- 150–170 W for hours, heart rate in the 120s and 130s. Below LT1.
+- 185–200 W for 20 minutes, repeated, heart rate 137–143, decoupling about zero. One shelf. 17 Dec did not separate 190 from 200.
+- On 21 Nov, inside one ride, 185 W was 141, 190 W was 145, and 193 W was 150. The shelf is not perfectly flat when the steps are continuous.
+- 195–205 W late in the 14 Nov four-hour ride: 148–151. Same watts, higher once the ride is long.
+- 228 W for 10 minutes: 154–159. That is above LT1.
+
+The estimate is 190–205 W, center 200 W, about 15 W either way. 200 W is 79% of the indoor 252. It may already be a few watts into the heavy domain. A 20-minute rep cannot see the first lactate rise. The check is a continuous 45–60 minutes. If 190 W stays near 140–145 and the decoupling stays under 5%, that power is at or below LT1. If the heart rate climbs through the 150s, it is above. Do not move the long ride to 200 W off this. The legs still limit the long day at 150–170 W. 200 W stays a block, not the ride.
+
 ## A races
 
 Two races, five weeks apart. Shamrock is first. Neither goal has a made-up split.

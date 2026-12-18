@@ -182,3 +182,4 @@
 - [[2026-12-14]] — 16 Dec 4×8: 4:11, 4:08, 4:12, 4:12. Heart rate ended 177–180. The session counts. Next still starts at 4:10.
 - [[2026-12-14]] — 17 Dec was 4×20 at 190–200 W, HR 139–143. Coupled. Same heart rate as the 12 Dec 185s, at more watts. Not the flat ride.
 - [[profile]] — 9 Dec: two clean sessions, then start at the fast end. Old long-ride bands deleted.
+- [[profile]] — Indoor LT1 estimated at 190–205 W, center 200. Not a lactate test. Long ride stays 150–170.
