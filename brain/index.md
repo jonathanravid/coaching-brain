@@ -176,7 +176,7 @@
 - [[2026-12-07]] — 11 Dec 2×20: 245 W at 161, 246 W at 164. Second clean one. Next starts at 252.
 - [[2026-12-07]] — 12 Dec was 6×20 at 185 W. Inside each rep, decoupling −1.4% to +1.6%. Not the flat ride.
 - [[2026-12-07]] — 13 Dec long run 5:02 at 156. Max 167 was one slow kilometer. Same pace as 22 Nov cost the same heart rate. Easy for Sunday is 5:10–5:25.
-- [[2026-12-14]] — Friday off, Saturday is 2×20 at 252 W. Thursday stays the easy 3:45.
+- [[2026-12-14]] — Saturday is 3:00 with the 2×20 at 252 in the first hour. Sunday stays the long run.
 - [[2026-12-14]] — Tuesday is the over-unders. Wednesday is the 4×8. Switched for the rain and humidity.
 - [[2026-12-14]] — 15 Dec over-unders: both 220s were there. Heart rate fell 8–11 bpm. Ended 161–167. Watts stay 260/220.
 - [[2026-12-14]] — 16 Dec 4×8: 4:11, 4:08, 4:12, 4:12. Heart rate ended 177–180. The session counts. Next still starts at 4:10.
