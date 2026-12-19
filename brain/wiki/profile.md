@@ -131,6 +131,7 @@ Indoor, trainer, MEASURED:
 - 251 W for 20 min on 24 Nov: average 163, max 167, efficiency 1.534 (MEASURED).
 - 245 W for 20 min on 11 Dec: average 161, max 167, efficiency 1.516 (MEASURED).
 - 246 W for 20 min on 11 Dec: average 164, max 168, efficiency 1.500 (MEASURED).
+- 245 W for 20 min on 19 Dec, twice, after an hour at 165 W: average 166 and 168, finished 170 and 171, max 173. Efficiency 1.478 and 1.461. Decoupling +3.2% and +2.3% (MEASURED). Same watts as 11 Dec, about 5 bpm higher. The reps were at the end, not the start.
 - 229–235 W sweet spot on 28 Oct: average 156–159, max 163–167.
 - 228 W for 10 min on 30 Nov, three times: average 154, 158, 159, max 161–164. Efficiency 1.481, 1.443, 1.434 (MEASURED).
 - 246 W for 15 min on 30 Oct, twice: average 160 and 164, max 167 and 170.
