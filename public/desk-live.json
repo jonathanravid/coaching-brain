@@ -2,12 +2,48 @@
   "ok": true,
   "today": "2026-12-20",
   "asOf": "2026-12-20",
-  "ctl": 85.5,
-  "atl": 95.5,
-  "form": -10,
+  "ctl": 86.5,
+  "atl": 101.4,
+  "form": -14.8,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-20",
+      "name": "Zwift - Beach Island Loop in Watopia",
+      "type": "VirtualRide",
+      "mins": 24,
+      "km": 13,
+      "avgHr": 130,
+      "maxHr": 135,
+      "avgW": 157,
+      "np": 159,
+      "load": 16
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Zwift - Three Village Loop in Makuri Islands",
+      "type": "VirtualRide",
+      "mins": 21,
+      "km": 10.8,
+      "avgHr": 132,
+      "maxHr": 142,
+      "avgW": 158,
+      "np": 159,
+      "load": 14
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Zwift - Sprinter's Playground in Makuri Islands",
+      "type": "VirtualRide",
+      "mins": 22,
+      "km": 12.6,
+      "avgHr": 132,
+      "maxHr": 139,
+      "avgW": 154,
+      "np": 155,
+      "load": 14
+    },
     {
       "date": "2026-12-20",
       "name": "Virginia Beach Running",
@@ -360,16 +396,16 @@
     },
     {
       "d": "2026-12-20",
-      "ctl": 85.5,
-      "atl": 95.5,
-      "form": -10
+      "ctl": 86.5,
+      "atl": 101.4,
+      "form": -14.8
     },
     {
       "d": "2026-12-21",
-      "ctl": 84.5,
-      "atl": 88.6,
-      "form": -4.1
+      "ctl": 85.5,
+      "atl": 93.7,
+      "form": -8.2
     }
   ],
-  "refreshedAt": "2026-12-20T22:30:21.722Z"
+  "refreshedAt": "2026-12-21T02:15:37.199Z"
 }
