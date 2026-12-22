@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-21",
   "asOf": "2026-12-21",
-  "ctl": 85.5,
-  "atl": 93.7,
-  "form": -8.2,
+  "ctl": 85.8,
+  "atl": 95.1,
+  "form": -9.3,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-21",
+      "name": "Zwift",
+      "type": "VirtualRide",
+      "mins": 76,
+      "km": 28.4,
+      "avgHr": 127,
+      "maxHr": 139,
+      "avgW": 162,
+      "np": 164,
+      "load": 54
+    },
     {
       "date": "2026-12-20",
       "name": "Zwift - Beach Island Loop in Watopia",
@@ -360,16 +372,16 @@
     },
     {
       "d": "2026-12-21",
-      "ctl": 85.5,
-      "atl": 93.7,
-      "form": -8.2
+      "ctl": 85.8,
+      "atl": 95.1,
+      "form": -9.3
     },
     {
       "d": "2026-12-22",
-      "ctl": 83.5,
-      "atl": 81.2,
-      "form": 2.3
+      "ctl": 83.8,
+      "atl": 82.4,
+      "form": 1.4
     }
   ],
-  "refreshedAt": "2026-12-21T19:07:58.525Z"
+  "refreshedAt": "2026-12-22T01:32:37.152Z"
 }
