@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-27",
   "asOf": "2026-12-27",
-  "ctl": 76.6,
-  "atl": 51,
-  "form": 25.6,
+  "ctl": 78.7,
+  "atl": 62.8,
+  "form": 15.9,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-27",
+      "name": "Williamsport Running",
+      "type": "Run",
+      "mins": 83,
+      "km": 16.1,
+      "avgHr": 158,
+      "maxHr": 167,
+      "avgW": null,
+      "np": null,
+      "load": 89
+    },
     {
       "date": "2026-12-25",
       "name": "Washington County - 4x8'",
@@ -300,16 +312,16 @@
     },
     {
       "d": "2026-12-27",
-      "ctl": 76.6,
-      "atl": 51,
-      "form": 25.6
+      "ctl": 78.7,
+      "atl": 62.8,
+      "form": 15.9
     },
     {
       "d": "2026-12-28",
-      "ctl": 74.8,
-      "atl": 44.2,
-      "form": 30.6
+      "ctl": 76.8,
+      "atl": 54.5,
+      "form": 22.4
     }
   ],
-  "refreshedAt": "2026-12-27T08:56:39.173Z"
+  "refreshedAt": "2026-12-27T16:18:35.523Z"
 }
