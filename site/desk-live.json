@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-28",
   "asOf": "2026-12-28",
-  "ctl": 76.8,
-  "atl": 54.5,
-  "form": 22.4,
+  "ctl": 77.4,
+  "atl": 57.7,
+  "form": 19.8,
   "restingHr": null,
   "restingDate": null,
   "sessions": [
+    {
+      "date": "2026-12-28",
+      "name": "Holiday easy spin ~200 W",
+      "type": "Ride",
+      "mins": 30,
+      "km": 0,
+      "avgHr": 130,
+      "maxHr": 130,
+      "avgW": 207,
+      "np": 199,
+      "load": 27
+    },
     {
       "date": "2026-12-27",
       "name": "Williamsport Running",
@@ -19,6 +31,18 @@
       "avgW": null,
       "np": null,
       "load": 89
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Holiday easy spin ~190 W",
+      "type": "Ride",
+      "mins": 30,
+      "km": 0,
+      "avgHr": 130,
+      "maxHr": 130,
+      "avgW": 197,
+      "np": 189,
+      "load": 25
     },
     {
       "date": "2026-12-25",
@@ -288,28 +312,28 @@
     },
     {
       "d": "2026-12-26",
-      "ctl": 77.8,
-      "atl": 55,
-      "form": 22.9
+      "ctl": 78.4,
+      "atl": 58.3,
+      "form": 20.1
     },
     {
       "d": "2026-12-27",
       "ctl": 78.7,
-      "atl": 62.8,
-      "form": 15.9
+      "atl": 62.4,
+      "form": 16.3
     },
     {
       "d": "2026-12-28",
-      "ctl": 76.8,
-      "atl": 54.5,
-      "form": 22.4
+      "ctl": 77.4,
+      "atl": 57.7,
+      "form": 19.8
     },
     {
       "d": "2026-12-29",
-      "ctl": 75,
-      "atl": 47.2,
-      "form": 27.8
+      "ctl": 75.6,
+      "atl": 50,
+      "form": 25.6
     }
   ],
-  "refreshedAt": "2026-12-28T08:18:40.527Z"
+  "refreshedAt": "2026-12-28T19:14:30.651Z"
 }
