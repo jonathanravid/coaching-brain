@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "today": "2026-12-29",
-  "asOf": "2026-12-29",
-  "ctl": 75.6,
-  "atl": 50,
-  "form": 25.6,
+  "today": "2026-12-30",
+  "asOf": "2026-12-30",
+  "ctl": 73.8,
+  "atl": 43.3,
+  "form": 30.5,
   "restingHr": 69,
   "restingDate": "2026-12-28",
   "sessions": [
@@ -187,39 +187,9 @@
       "avgW": 155,
       "np": 160,
       "load": 62
-    },
-    {
-      "date": "2026-12-13",
-      "name": "Block B — Easy spin 90 min",
-      "type": "Ride",
-      "mins": 80,
-      "km": 38.9,
-      "avgHr": 136,
-      "maxHr": 161,
-      "avgW": 168,
-      "np": 186,
-      "load": 63
-    },
-    {
-      "date": "2026-12-13",
-      "name": "Virginia Beach Running",
-      "type": "Run",
-      "mins": 84,
-      "km": 16.6,
-      "avgHr": 156,
-      "maxHr": 167,
-      "avgW": null,
-      "np": null,
-      "load": 93
     }
   ],
   "series": [
-    {
-      "d": "2026-12-13",
-      "ctl": 85.9,
-      "atl": 113.6,
-      "form": -27.8
-    },
     {
       "d": "2026-12-14",
       "ctl": 85.3,
@@ -321,7 +291,13 @@
       "ctl": 73.8,
       "atl": 43.3,
       "form": 30.5
+    },
+    {
+      "d": "2026-12-31",
+      "ctl": 73.2,
+      "atl": 43.7,
+      "form": 29.5
     }
   ],
-  "refreshedAt": "2026-12-30T00:46:25.311Z"
+  "refreshedAt": "2026-12-30T07:59:00.012Z"
 }
