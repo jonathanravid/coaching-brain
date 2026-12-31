@@ -2,12 +2,24 @@
   "ok": true,
   "today": "2026-12-31",
   "asOf": "2026-12-31",
-  "ctl": 73.2,
-  "atl": 43.7,
-  "form": 29.5,
+  "ctl": 73.4,
+  "atl": 44.6,
+  "form": 28.7,
   "restingHr": 69,
   "restingDate": "2026-12-28",
   "sessions": [
+    {
+      "date": "2026-12-31",
+      "name": "Holiday — Threshold 4x8 min",
+      "type": "Run",
+      "mins": 50,
+      "km": 9.6,
+      "avgHr": 154,
+      "maxHr": 180,
+      "avgW": null,
+      "np": null,
+      "load": 53
+    },
     {
       "date": "2026-12-28",
       "name": "Holiday easy spin ~200 W",
@@ -276,16 +288,16 @@
     },
     {
       "d": "2026-12-31",
-      "ctl": 73.2,
-      "atl": 43.7,
-      "form": 29.5
+      "ctl": 73.4,
+      "atl": 44.6,
+      "form": 28.7
     },
     {
       "d": "2027-01-01",
-      "ctl": 71.5,
-      "atl": 37.9,
-      "form": 33.6
+      "ctl": 71.6,
+      "atl": 38.7,
+      "form": 32.9
     }
   ],
-  "refreshedAt": "2026-12-31T11:10:11.947Z"
+  "refreshedAt": "2026-12-31T18:51:14.306Z"
 }
